@@ -37,6 +37,17 @@ Aufgebaut wie PreampCtrl (Data-In-Ports, `AlgEntry`, TI-DLL).
 
 **Bypass:** Die Kapseln 1..min(4, N) gehen durch, weitere Ausgänge sind stumm.
 
+## Parameter
+| Gruppe | Parameter |
+|---|---|
+| Eingang | **Eingang**: NT-SF1 (A-Format) / B-Format (FuMa, W X Y Z) / B-Format (AmbiX, W Y Z X). Kapselreihenfolge und Shelves wirken nur bei NT-SF1. |
+| Mikrofon | Kapselreihenfolge, Montage, Drehung, Neigung, Seite |
+| Virtuelle Mikrofone | **Pattern** (Hauptwert für alle) + **Pat Trim <LS>** pro Lautsprecher (−1…+1, wird addiert und auf Kugel…Acht begrenzt). Ab Stereo. Lautheit pro Kanal bleibt beim Ändern konstant. |
+| Pegel | Gain, dazu für Surround: Pegel L+R, C, Lss+Rss (5.x: Ls+Rs), Lsr+Rsr, Ltf+Rtf, Ltr+Rtr, LFE. Je nur, wenn das Format die Lautsprecher hat. |
+| Stereo | Stereo-Winkel |
+
+Alle Pegel- und Pattern-Werte stecken in der Decoder-Matrix und kosten auf dem DSP keine zusätzlichen Zyklen.
+
 ## Build-Projekte
 Alle drei Projekte sind Kopien der PreampCtrl-Projekte, ohne oscpack, Config und Page-Table.
 

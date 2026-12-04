@@ -50,5 +50,8 @@ const AAX_CEffectID kEffectID_SFDSP = "com.christianalpen.aax.sfmonitor-dsp";
 #define SFDSP_ParamID_XYZShelf   "XYZShelf"
 #define SFDSP_ParamID_ShelfFreq  "ShelfFreq"
 #define SFDSP_ParamID_StereoAng  "StereoAng"   // nur Stereo
+#define SFDSP_ParamID_Input      "Input"       // NT-SF1 / FuMa / AmbiX
+// Pattern-Trims pro Lautsprecher: "PT_<Name>", Pegelgruppen: "Lvl_<Gruppe>"
+// (Tabelle in SFDSP_Parameters.cpp)
 
 #endif // SFDSP_DEFS_H

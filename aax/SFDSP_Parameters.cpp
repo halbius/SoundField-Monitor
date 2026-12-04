@@ -15,6 +15,7 @@
 #include "AAX_CStringDisplayDelegate.h"
 
 #include <cstdio>
+#include <cstring>
 #include <map>
 #include <memory>
 
@@ -47,6 +48,56 @@ namespace
 		}
 	};
 	const SOrderTable& OrderTable() { static const SOrderTable t; return t; }
+
+	// Lautsprecher -> Pattern-Trim-Parameter und Pegelgruppe
+	struct SChannelParam
+	{
+		const char* speaker;    // Name aus sf::channelName()
+		const char* trimID;
+		const char* trimName;
+		const char* groupID;
+	};
+	const SChannelParam kChannelParams[] =
+	{
+		{ "L",   "PT_L",   "Pat Trim L",   "Lvl_LR"   },
+		{ "R",   "PT_R",   "Pat Trim R",   "Lvl_LR"   },
+		{ "C",   "PT_C",   "Pat Trim C",   "Lvl_C"    },
+		{ "Ls",  "PT_Ls",  "Pat Trim Ls",  "Lvl_Side" },
+		{ "Rs",  "PT_Rs",  "Pat Trim Rs",  "Lvl_Side" },
+		{ "Lss", "PT_Lss", "Pat Trim Lss", "Lvl_Side" },
+		{ "Rss", "PT_Rss", "Pat Trim Rss", "Lvl_Side" },
+		{ "Lsr", "PT_Lsr", "Pat Trim Lsr", "Lvl_Rear" },
+		{ "Rsr", "PT_Rsr", "Pat Trim Rsr", "Lvl_Rear" },
+		{ "Ltf", "PT_Ltf", "Pat Trim Ltf", "Lvl_TF"   },
+		{ "Rtf", "PT_Rtf", "Pat Trim Rtf", "Lvl_TF"   },
+		{ "Ltr", "PT_Ltr", "Pat Trim Ltr", "Lvl_TR"   },
+		{ "Rtr", "PT_Rtr", "Pat Trim Rtr", "Lvl_TR"   }
+	};
+
+	struct SGroupParam { const char* id; const char* name; const char* name5x; };
+	const SGroupParam kGroupParams[] =
+	{
+		{ "Lvl_LR",   "Pegel L+R",     "Pegel L+R"   },
+		{ "Lvl_C",    "Pegel C",       "Pegel C"     },
+		{ "Lvl_Side", "Pegel Lss+Rss", "Pegel Ls+Rs" },
+		{ "Lvl_Rear", "Pegel Lsr+Rsr", "Pegel Lsr+Rsr" },
+		{ "Lvl_TF",   "Pegel Ltf+Rtf", "Pegel Ltf+Rtf" },
+		{ "Lvl_TR",   "Pegel Ltr+Rtr", "Pegel Ltr+Rtr" }
+	};
+
+	const SChannelParam* FindChannel(const char* speaker)
+	{
+		for (size_t i = 0; i < sizeof(kChannelParams) / sizeof(kChannelParams[0]); ++i)
+			if (std::strcmp(kChannelParams[i].speaker, speaker) == 0)
+				return &kChannelParams[i];
+		return nullptr;
+	}
+
+	bool IsSurround(sf::Layout l)
+	{
+		return l == sf::Layout::L5_1 || l == sf::Layout::L7_1 ||
+		       l == sf::Layout::L5_1_4 || l == sf::Layout::L7_1_4;
+	}
 
 	sf::Layout LayoutFromStem(AAX_EStemFormat f)
 	{
@@ -129,6 +180,14 @@ AAX_Result SFDSP_Parameters::EffectInit()
 		mPacketDispatcher.RegisterPacket(id.CString(), eAlgPortID_BypassIn);
 	}
 
+	// --- Eingang und Mikrofon ------------------------------------------------
+	{
+		std::map<int32_t, AAX_CString> m;
+		m[0] = AAX_CString("NT-SF1 (A-Format)");
+		m[1] = AAX_CString("B-Format (FuMa)");
+		m[2] = AAX_CString("B-Format (AmbiX)");
+		AddListParam(SFDSP_ParamID_Input, "Eingang", m);
+	}
 	AddListParam(SFDSP_ParamID_Order, "Kapselreihenfolge", OrderTable().names);
 	{
 		std::map<int32_t, AAX_CString> m;
@@ -141,13 +200,42 @@ AAX_Result SFDSP_Parameters::EffectInit()
 	AddFloatParam(SFDSP_ParamID_Yaw,       "Drehung",       0.0f, -180.0f,   180.0f, " deg", 361);
 	AddFloatParam(SFDSP_ParamID_Pitch,     "Neigung",       0.0f,  -90.0f,    90.0f, " deg", 181);
 	AddFloatParam(SFDSP_ParamID_Roll,      "Seite",         0.0f,  -90.0f,    90.0f, " deg", 181);
+
+	// --- Virtuelle Mikrofone ---------------------------------------------------
 	if (layout != sf::Layout::AmbiX_FOA)
 		AddFloatParam(SFDSP_ParamID_Pattern, "Pattern",     0.5f,    0.0f,     1.0f, "",     101);
 	if (layout == sf::Layout::Stereo)
 		AddFloatParam(SFDSP_ParamID_StereoAng, "Stereo-Winkel", 45.0f, 0.0f, 90.0f, " deg",   91);
+
+	// Pattern-Trim pro Lautsprecher (auf den Hauptwert addiert), ab Stereo
+	if (layout == sf::Layout::Stereo || IsSurround(layout))
+	{
+		for (int ch = 0; ch < sf::numOutputs(layout); ++ch)
+			if (const SChannelParam* cp = FindChannel(sf::channelName(layout, ch)))
+				AddFloatParam(cp->trimID, cp->trimName, 0.0f, -1.0f, 1.0f, "", 201);
+	}
+
+	// --- Pegel -----------------------------------------------------------------
 	AddFloatParam(SFDSP_ParamID_Gain,      "Gain",          0.0f,  -24.0f,    12.0f, " dB",  361);
+	if (IsSurround(layout))
+	{
+		const bool is5x = (layout == sf::Layout::L5_1 || layout == sf::Layout::L5_1_4);
+		for (size_t g = 0; g < sizeof(kGroupParams) / sizeof(kGroupParams[0]); ++g)
+		{
+			// Gruppe nur anlegen, wenn das Layout einen ihrer Lautsprecher hat
+			bool used = false;
+			for (int ch = 0; ch < sf::numOutputs(layout); ++ch)
+				if (const SChannelParam* cp = FindChannel(sf::channelName(layout, ch)))
+					used = used || std::strcmp(cp->groupID, kGroupParams[g].id) == 0;
+			if (used)
+				AddFloatParam(kGroupParams[g].id, is5x ? kGroupParams[g].name5x : kGroupParams[g].name,
+				              0.0f, -60.0f, 12.0f, " dB", 721);
+		}
+	}
 	if (sf::lfeIndex(layout) >= 0)
-		AddFloatParam(SFDSP_ParamID_LFE,   "LFE",        -120.0f, -120.0f,     0.0f, " dB",  241);
+		AddFloatParam(SFDSP_ParamID_LFE,   "Pegel LFE",  -120.0f, -120.0f,     0.0f, " dB",  241);
+
+	// --- Kapselkorrektur (nur NT-SF1) ------------------------------------------
 	AddFloatParam(SFDSP_ParamID_WShelf,    "W Shelf",       0.0f,   -6.0f,     6.0f, " dB",  121);
 	AddFloatParam(SFDSP_ParamID_XYZShelf,  "XYZ Shelf",     0.0f,   -6.0f,     6.0f, " dB",  121);
 	AddFloatParam(SFDSP_ParamID_ShelfFreq, "Shelf Freq", 5000.0f, 1000.0f, 12000.0f, " Hz",  111);
@@ -181,6 +269,22 @@ void SFDSP_Parameters::FillParams(sf::Params& p)
 	p.layout = LayoutFromStem(mStemFormat);
 	if (p.layout == sf::Layout::Stereo)
 		p.stereoAngleDeg = GetFloat(SFDSP_ParamID_StereoAng);
+
+	switch (GetInt(SFDSP_ParamID_Input))
+	{
+		case 1:  p.input = sf::InputFormat::BFormat_FuMa;  break;
+		case 2:  p.input = sf::InputFormat::BFormat_AmbiX; break;
+		default: p.input = sf::InputFormat::NTSF1_AFormat; break;
+	}
+
+	// Pattern-Trim und Pegel pro Kanal (fehlende Parameter liefern 0)
+	for (int ch = 0; ch < sf::numOutputs(p.layout); ++ch)
+	{
+		const SChannelParam* cp = FindChannel(sf::channelName(p.layout, ch));
+		if (!cp) continue;
+		p.patternTrim[ch]   = GetFloat(cp->trimID);
+		p.channelGainDb[ch] = GetFloat(cp->groupID);
+	}
 
 	int32_t order = GetInt(SFDSP_ParamID_Order);
 	if (order < 0 || order > 23) order = 0;

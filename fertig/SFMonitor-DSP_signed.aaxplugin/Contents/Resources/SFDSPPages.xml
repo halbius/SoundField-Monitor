@@ -1,0 +1,3205 @@
+<?xml version='1.0' encoding='US-ASCII' standalone='yes'?>
+<!-- SoundField Monitor DSP: Page Tables (Aufbau wie PreampCtrlPages.xml) -->
+<PageTables vers='6.4.0.89'>
+	<PageTableLayouts>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFn1'>
+			<Desc>SF Monitor DSP Native Mono</Desc>
+			<Layout>SFLayout_mono</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFt1'>
+			<Desc>SF Monitor DSP TI Mono</Desc>
+			<Layout>SFLayout_mono</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFn2'>
+			<Desc>SF Monitor DSP Native Stereo</Desc>
+			<Layout>SFLayout_st</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFt2'>
+			<Desc>SF Monitor DSP TI Stereo</Desc>
+			<Layout>SFLayout_st</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFn5'>
+			<Desc>SF Monitor DSP Native 5.1</Desc>
+			<Layout>SFLayout_51</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFt5'>
+			<Desc>SF Monitor DSP TI 5.1</Desc>
+			<Layout>SFLayout_51</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFn7'>
+			<Desc>SF Monitor DSP Native 7.1</Desc>
+			<Layout>SFLayout_71</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFt7'>
+			<Desc>SF Monitor DSP TI 7.1</Desc>
+			<Layout>SFLayout_71</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFnA'>
+			<Desc>SF Monitor DSP Native 5.1.4</Desc>
+			<Layout>SFLayout_514</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFtA'>
+			<Desc>SF Monitor DSP TI 5.1.4</Desc>
+			<Layout>SFLayout_514</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFnB'>
+			<Desc>SF Monitor DSP Native 7.1.4</Desc>
+			<Layout>SFLayout_714</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFtB'>
+			<Desc>SF Monitor DSP TI 7.1.4</Desc>
+			<Layout>SFLayout_714</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFnF'>
+			<Desc>SF Monitor DSP Native AmbiX</Desc>
+			<Layout>SFLayout_ambix</Layout>
+		</Plugin>
+		<Plugin manID='PrCA' prodID='SFdp' plugID='SFtF'>
+			<Desc>SF Monitor DSP TI AmbiX</Desc>
+			<Layout>SFLayout_ambix</Layout>
+		</Plugin>
+		<PTLayout name='SFLayout_mono'>
+			<PageTable type='Av18' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av48' pgsz='96'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av41' pgsz='12'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av46' pgsz='72'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av81' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='BkCS' pgsz='12'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='BkSF' pgsz='16'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='FrTL' pgsz='24'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='HgTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>Gain</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='MkTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>Gain</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PcTL' pgsz='16'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PgTL' pgsz='12'>
+				<Page num='1'>
+					<ID>MasterBypassID</ID>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+			</PageTable>
+		</PTLayout>
+
+		<PTLayout name='SFLayout_st'>
+			<PageTable type='Av18' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='StereoAng' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av48' pgsz='96'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='StereoAng' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av41' pgsz='12'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='StereoAng' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='4'>
+					<Cell row='1' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av46' pgsz='72'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='StereoAng' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av81' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='StereoAng' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='BkCS' pgsz='12'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='BkSF' pgsz='16'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='FrTL' pgsz='24'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>StereoAng</ID>
+					<ID>PT_L</ID>
+					<ID>PT_R</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='HgTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>StereoAng</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='MkTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>StereoAng</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PcTL' pgsz='16'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>StereoAng</ID>
+					<ID>PT_L</ID>
+					<ID>PT_R</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PgTL' pgsz='15'>
+				<Page num='1'>
+					<ID>MasterBypassID</ID>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>StereoAng</ID>
+					<ID>PT_L</ID>
+					<ID>PT_R</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+			</PageTable>
+		</PTLayout>
+
+		<PTLayout name='SFLayout_51'>
+			<PageTable type='Av18' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_Ls' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='PT_Rs' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av48' pgsz='96'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='PT_Ls' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='PT_Rs' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av41' pgsz='12'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='PT_Ls' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_Rs' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='4'>
+					<Cell row='1' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='5'>
+					<Cell row='1' col='1' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av46' pgsz='72'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='PT_Ls' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='PT_Rs' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av81' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='PT_Ls' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_Rs' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='BkCS' pgsz='12'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='BkSF' pgsz='16'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='FrTL' pgsz='24'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Ls</ID>
+					<ID>PT_Rs</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='HgTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='MkTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PcTL' pgsz='20'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Ls</ID>
+					<ID>PT_Rs</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PgTL' pgsz='21'>
+				<Page num='1'>
+					<ID>MasterBypassID</ID>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Ls</ID>
+					<ID>PT_Rs</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+			</PageTable>
+		</PTLayout>
+
+		<PTLayout name='SFLayout_71'>
+			<PageTable type='Av18' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_Lss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='PT_Rss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='PT_Lsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='PT_Rsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Lvl_Rear' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av48' pgsz='96'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='PT_Lss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='PT_Rss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='PT_Lsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='PT_Rsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='Lvl_Rear' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av41' pgsz='12'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='PT_Lss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_Rss' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='4'>
+					<Cell row='1' col='1' knobID='PT_Lsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_Rsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='5'>
+					<Cell row='1' col='1' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Lvl_Rear' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='6'>
+					<Cell row='1' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av46' pgsz='72'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='PT_Lss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='PT_Rss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='PT_Lsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='PT_Rsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='Lvl_Rear' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av81' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='PT_Lss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_Rss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='PT_Lsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='PT_Rsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Lvl_Rear' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='BkCS' pgsz='12'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='BkSF' pgsz='16'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='FrTL' pgsz='24'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Lss</ID>
+					<ID>PT_Rss</ID>
+					<ID>PT_Lsr</ID>
+					<ID>PT_Rsr</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>Lvl_Rear</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='HgTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='MkTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PcTL' pgsz='23'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Lss</ID>
+					<ID>PT_Rss</ID>
+					<ID>PT_Lsr</ID>
+					<ID>PT_Rsr</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>Lvl_Rear</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PgTL' pgsz='24'>
+				<Page num='1'>
+					<ID>MasterBypassID</ID>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Lss</ID>
+					<ID>PT_Rss</ID>
+					<ID>PT_Lsr</ID>
+					<ID>PT_Rsr</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>Lvl_Rear</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+			</PageTable>
+		</PTLayout>
+
+		<PTLayout name='SFLayout_514'>
+			<PageTable type='Av18' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_Ls' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='PT_Rs' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='PT_Ltf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='PT_Rtf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='PT_Ltr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='PT_Rtr' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Lvl_TF' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Lvl_TR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='4'>
+					<Cell row='1' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av48' pgsz='96'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='PT_Ls' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='PT_Rs' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='PT_Ltf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='PT_Rtf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='PT_Ltr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='PT_Rtr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Lvl_TF' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='Lvl_TR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='7' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av41' pgsz='12'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='PT_Ls' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_Rs' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='4'>
+					<Cell row='1' col='1' knobID='PT_Ltf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_Rtf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='PT_Ltr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_Rtr' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='5'>
+					<Cell row='1' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='6'>
+					<Cell row='1' col='1' knobID='Lvl_TF' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Lvl_TR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='7'>
+					<Cell row='1' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av46' pgsz='72'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='PT_Ls' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='PT_Rs' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='PT_Ltf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='PT_Rtf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='PT_Ltr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='PT_Rtr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Lvl_TF' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='Lvl_TR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av81' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='PT_Ls' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_Rs' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='PT_Ltf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='PT_Rtf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='PT_Ltr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='PT_Rtr' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='Lvl_TF' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='Lvl_TR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='4'>
+					<Cell row='1' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='BkCS' pgsz='12'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='BkSF' pgsz='16'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='FrTL' pgsz='26'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Ls</ID>
+					<ID>PT_Rs</ID>
+					<ID>PT_Ltf</ID>
+					<ID>PT_Rtf</ID>
+					<ID>PT_Ltr</ID>
+					<ID>PT_Rtr</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>Lvl_TF</ID>
+					<ID>Lvl_TR</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='HgTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='MkTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PcTL' pgsz='26'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Ls</ID>
+					<ID>PT_Rs</ID>
+					<ID>PT_Ltf</ID>
+					<ID>PT_Rtf</ID>
+					<ID>PT_Ltr</ID>
+					<ID>PT_Rtr</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>Lvl_TF</ID>
+					<ID>Lvl_TR</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PgTL' pgsz='27'>
+				<Page num='1'>
+					<ID>MasterBypassID</ID>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Ls</ID>
+					<ID>PT_Rs</ID>
+					<ID>PT_Ltf</ID>
+					<ID>PT_Rtf</ID>
+					<ID>PT_Ltr</ID>
+					<ID>PT_Rtr</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>Lvl_TF</ID>
+					<ID>Lvl_TR</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+			</PageTable>
+		</PTLayout>
+
+		<PTLayout name='SFLayout_714'>
+			<PageTable type='Av18' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_Lss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='PT_Rss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='PT_Lsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='PT_Rsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='PT_Ltf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='PT_Rtf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='PT_Ltr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='PT_Rtr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Lvl_Rear' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='Lvl_TF' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='4'>
+					<Cell row='1' col='1' knobID='Lvl_TR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av48' pgsz='96'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='PT_Lss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='PT_Rss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='PT_Lsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='PT_Rsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='PT_Ltf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='PT_Rtf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='PT_Ltr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='PT_Rtr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='Lvl_Rear' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='Lvl_TF' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Lvl_TR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='7' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='7' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='7' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av41' pgsz='12'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='PT_Lss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_Rss' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='4'>
+					<Cell row='1' col='1' knobID='PT_Lsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_Rsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='PT_Ltf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_Rtf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='5'>
+					<Cell row='1' col='1' knobID='PT_Ltr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_Rtr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='6'>
+					<Cell row='1' col='1' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Lvl_Rear' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Lvl_TF' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='7'>
+					<Cell row='1' col='1' knobID='Lvl_TR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='8'>
+					<Cell row='1' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av46' pgsz='72'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='PT_Lss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='PT_Rss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='PT_Lsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='PT_Rsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='PT_Ltf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='PT_Rtf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='PT_Ltr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='PT_Rtr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='Lvl_Rear' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='Lvl_TF' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='Lvl_TR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av81' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='Pattern' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='PT_L' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='PT_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_R' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='PT_Lss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='PT_Rss' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='PT_Lsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='PT_Rsr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='PT_Ltf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='PT_Rtf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='PT_Ltr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='PT_Rtr' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Lvl_LR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='Lvl_C' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='Lvl_Side' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='Lvl_Rear' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='Lvl_TF' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='4'>
+					<Cell row='1' col='1' knobID='Lvl_TR' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='LFE' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='BkCS' pgsz='12'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='BkSF' pgsz='16'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='FrTL' pgsz='29'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Lss</ID>
+					<ID>PT_Rss</ID>
+					<ID>PT_Lsr</ID>
+					<ID>PT_Rsr</ID>
+					<ID>PT_Ltf</ID>
+					<ID>PT_Rtf</ID>
+					<ID>PT_Ltr</ID>
+					<ID>PT_Rtr</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>Lvl_Rear</ID>
+					<ID>Lvl_TF</ID>
+					<ID>Lvl_TR</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='HgTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='MkTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PcTL' pgsz='29'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Lss</ID>
+					<ID>PT_Rss</ID>
+					<ID>PT_Lsr</ID>
+					<ID>PT_Rsr</ID>
+					<ID>PT_Ltf</ID>
+					<ID>PT_Rtf</ID>
+					<ID>PT_Ltr</ID>
+					<ID>PT_Rtr</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>Lvl_Rear</ID>
+					<ID>Lvl_TF</ID>
+					<ID>Lvl_TR</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PgTL' pgsz='30'>
+				<Page num='1'>
+					<ID>MasterBypassID</ID>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Pattern</ID>
+					<ID>PT_L</ID>
+					<ID>PT_C</ID>
+					<ID>PT_R</ID>
+					<ID>PT_Lss</ID>
+					<ID>PT_Rss</ID>
+					<ID>PT_Lsr</ID>
+					<ID>PT_Rsr</ID>
+					<ID>PT_Ltf</ID>
+					<ID>PT_Rtf</ID>
+					<ID>PT_Ltr</ID>
+					<ID>PT_Rtr</ID>
+					<ID>Gain</ID>
+					<ID>Lvl_LR</ID>
+					<ID>Lvl_C</ID>
+					<ID>Lvl_Side</ID>
+					<ID>Lvl_Rear</ID>
+					<ID>Lvl_TF</ID>
+					<ID>Lvl_TR</ID>
+					<ID>LFE</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+			</PageTable>
+		</PTLayout>
+
+		<PTLayout name='SFLayout_ambix'>
+			<PageTable type='Av18' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av48' pgsz='96'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='7' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='8' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av41' pgsz='12'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='3'>
+					<Cell row='1' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av46' pgsz='72'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='2' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='2' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='2' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='2' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='3' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='3' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='3' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='4' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='5' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='1' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='6' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='Av81' pgsz='24'>
+				<Page num='1'>
+					<Cell row='1' col='1' knobID='Input' inOutButtonID='MasterBypassID' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='Order' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='Mount' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='Yaw' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='Pitch' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='Roll' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='Gain' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='WShelf' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<Page num='2'>
+					<Cell row='1' col='1' knobID='XYZShelf' inOutButtonID='' selectButtonID=''/>
+					<Cell row='2' col='1' knobID='ShelfFreq' inOutButtonID='' selectButtonID=''/>
+					<Cell row='3' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='4' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='5' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='6' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='7' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+					<Cell row='8' col='1' knobID='' inOutButtonID='' selectButtonID=''/>
+				</Page>
+				<FirstPg cat='0'>0</FirstPg>
+				<FirstPg cat='1'>0</FirstPg>
+				<FirstPg cat='2'>0</FirstPg>
+				<FirstPg cat='4'>0</FirstPg>
+				<FirstPg cat='8'>0</FirstPg>
+				<FirstPg cat='16'>0</FirstPg>
+				<FirstPg cat='32'>0</FirstPg>
+				<FirstPg cat='64'>0</FirstPg>
+				<FirstPg cat='128'>0</FirstPg>
+				<FirstPg cat='256'>0</FirstPg>
+				<FirstPg cat='512'>0</FirstPg>
+				<FirstPg cat='1024'>0</FirstPg>
+				<FirstPg cat='2048'>0</FirstPg>
+			</PageTable>
+			<PageTable type='BkCS' pgsz='12'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='BkSF' pgsz='16'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='FrTL' pgsz='24'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='HgTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='MkTL' pgsz='8'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PcTL' pgsz='16'>
+				<Page num='1'>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+				<FirstPg cat='0'>1</FirstPg>
+				<FirstPg cat='1'>1</FirstPg>
+				<FirstPg cat='2'>1</FirstPg>
+				<FirstPg cat='4'>1</FirstPg>
+				<FirstPg cat='8'>1</FirstPg>
+				<FirstPg cat='16'>1</FirstPg>
+				<FirstPg cat='32'>1</FirstPg>
+				<FirstPg cat='64'>1</FirstPg>
+				<FirstPg cat='128'>1</FirstPg>
+				<FirstPg cat='256'>1</FirstPg>
+				<FirstPg cat='512'>1</FirstPg>
+				<FirstPg cat='1024'>1</FirstPg>
+				<FirstPg cat='2048'>1</FirstPg>
+			</PageTable>
+			<PageTable type='PgTL' pgsz='11'>
+				<Page num='1'>
+					<ID>MasterBypassID</ID>
+					<ID>Input</ID>
+					<ID>Order</ID>
+					<ID>Mount</ID>
+					<ID>Yaw</ID>
+					<ID>Pitch</ID>
+					<ID>Roll</ID>
+					<ID>Gain</ID>
+					<ID>WShelf</ID>
+					<ID>XYZShelf</ID>
+					<ID>ShelfFreq</ID>
+				</Page>
+			</PageTable>
+		</PTLayout>
+
+	</PageTableLayouts>
+
+	<ControlNamesVariations>
+		<Ctrl ID='Input'>
+			<name typ='PgTL' sz='3'>In </name>
+			<name typ='PgTL' sz='7'>Eingang</name>
+		</Ctrl>
+		<Ctrl ID='Pattern'>
+			<name typ='PgTL' sz='3'>Pat</name>
+			<name typ='PgTL' sz='7'>Pattern</name>
+		</Ctrl>
+		<Ctrl ID='Yaw'>
+			<name typ='PgTL' sz='3'>Rot</name>
+			<name typ='PgTL' sz='7'>Drehung</name>
+		</Ctrl>
+		<Ctrl ID='Pitch'>
+			<name typ='PgTL' sz='3'>Tlt</name>
+			<name typ='PgTL' sz='7'>Neigung</name>
+		</Ctrl>
+		<Ctrl ID='Roll'>
+			<name typ='PgTL' sz='3'>Rol</name>
+			<name typ='PgTL' sz='5'>Seite</name>
+		</Ctrl>
+		<Ctrl ID='Mount'>
+			<name typ='PgTL' sz='3'>Mnt</name>
+			<name typ='PgTL' sz='7'>Montage</name>
+		</Ctrl>
+		<Ctrl ID='Order'>
+			<name typ='PgTL' sz='3'>Ord</name>
+			<name typ='PgTL' sz='7'>Kapseln</name>
+		</Ctrl>
+		<Ctrl ID='Gain'>
+			<name typ='PgTL' sz='3'>Gn </name>
+			<name typ='PgTL' sz='4'>Gain</name>
+		</Ctrl>
+		<Ctrl ID='LFE'>
+			<name typ='PgTL' sz='3'>LFE</name>
+			<name typ='PgTL' sz='3'>LFE</name>
+		</Ctrl>
+		<Ctrl ID='WShelf'>
+			<name typ='PgTL' sz='3'>WSh</name>
+			<name typ='PgTL' sz='7'>W Shelf</name>
+		</Ctrl>
+		<Ctrl ID='XYZShelf'>
+			<name typ='PgTL' sz='3'>XSh</name>
+			<name typ='PgTL' sz='7'>XYZShlf</name>
+		</Ctrl>
+		<Ctrl ID='ShelfFreq'>
+			<name typ='PgTL' sz='3'>SFq</name>
+			<name typ='PgTL' sz='7'>ShlfFrq</name>
+		</Ctrl>
+		<Ctrl ID='StereoAng'>
+			<name typ='PgTL' sz='3'>StA</name>
+			<name typ='PgTL' sz='7'>StWinkl</name>
+		</Ctrl>
+		<Ctrl ID='MasterBypassID'>
+			<name typ='PgTL' sz='3'>Byp</name>
+			<name typ='PgTL' sz='6'>Bypass</name>
+		</Ctrl>
+		<Ctrl ID='Lvl_LR'>
+			<name typ='PgTL' sz='3'>LR </name>
+			<name typ='PgTL' sz='7'>Lvl L+R</name>
+		</Ctrl>
+		<Ctrl ID='Lvl_C'>
+			<name typ='PgTL' sz='3'>C  </name>
+			<name typ='PgTL' sz='5'>Lvl C</name>
+		</Ctrl>
+		<Ctrl ID='Lvl_Side'>
+			<name typ='PgTL' sz='3'>Sid</name>
+			<name typ='PgTL' sz='7'>LvlSide</name>
+		</Ctrl>
+		<Ctrl ID='Lvl_Rear'>
+			<name typ='PgTL' sz='3'>Rea</name>
+			<name typ='PgTL' sz='7'>LvlRear</name>
+		</Ctrl>
+		<Ctrl ID='Lvl_TF'>
+			<name typ='PgTL' sz='3'>TF </name>
+			<name typ='PgTL' sz='6'>Lvl TF</name>
+		</Ctrl>
+		<Ctrl ID='Lvl_TR'>
+			<name typ='PgTL' sz='3'>TR </name>
+			<name typ='PgTL' sz='6'>Lvl TR</name>
+		</Ctrl>
+		<Ctrl ID='PT_L'>
+			<name typ='PgTL' sz='3'>PL </name>
+			<name typ='PgTL' sz='5'>Pat L</name>
+		</Ctrl>
+		<Ctrl ID='PT_R'>
+			<name typ='PgTL' sz='3'>PR </name>
+			<name typ='PgTL' sz='5'>Pat R</name>
+		</Ctrl>
+		<Ctrl ID='PT_C'>
+			<name typ='PgTL' sz='3'>PC </name>
+			<name typ='PgTL' sz='5'>Pat C</name>
+		</Ctrl>
+		<Ctrl ID='PT_Ls'>
+			<name typ='PgTL' sz='3'>PLs</name>
+			<name typ='PgTL' sz='6'>Pat Ls</name>
+		</Ctrl>
+		<Ctrl ID='PT_Rs'>
+			<name typ='PgTL' sz='3'>PRs</name>
+			<name typ='PgTL' sz='6'>Pat Rs</name>
+		</Ctrl>
+		<Ctrl ID='PT_Lss'>
+			<name typ='PgTL' sz='3'>PLs</name>
+			<name typ='PgTL' sz='7'>Pat Lss</name>
+		</Ctrl>
+		<Ctrl ID='PT_Rss'>
+			<name typ='PgTL' sz='3'>PRs</name>
+			<name typ='PgTL' sz='7'>Pat Rss</name>
+		</Ctrl>
+		<Ctrl ID='PT_Lsr'>
+			<name typ='PgTL' sz='3'>PLs</name>
+			<name typ='PgTL' sz='7'>Pat Lsr</name>
+		</Ctrl>
+		<Ctrl ID='PT_Rsr'>
+			<name typ='PgTL' sz='3'>PRs</name>
+			<name typ='PgTL' sz='7'>Pat Rsr</name>
+		</Ctrl>
+		<Ctrl ID='PT_Ltf'>
+			<name typ='PgTL' sz='3'>PLt</name>
+			<name typ='PgTL' sz='7'>Pat Ltf</name>
+		</Ctrl>
+		<Ctrl ID='PT_Rtf'>
+			<name typ='PgTL' sz='3'>PRt</name>
+			<name typ='PgTL' sz='7'>Pat Rtf</name>
+		</Ctrl>
+		<Ctrl ID='PT_Ltr'>
+			<name typ='PgTL' sz='3'>PLt</name>
+			<name typ='PgTL' sz='7'>Pat Ltr</name>
+		</Ctrl>
+		<Ctrl ID='PT_Rtr'>
+			<name typ='PgTL' sz='3'>PRt</name>
+			<name typ='PgTL' sz='7'>Pat Rtr</name>
+		</Ctrl>
+	</ControlNamesVariations>
+
+	<Editor vers='1.3.7.1'>
+		<PluginList>
+			<RTAS>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFn1'>
+					<MenuStr>SF Monitor DSP Mono</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFn2'>
+					<MenuStr>SF Monitor DSP Stereo</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFn5'>
+					<MenuStr>SF Monitor DSP 5.1</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFn7'>
+					<MenuStr>SF Monitor DSP 7.1</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFnA'>
+					<MenuStr>SF Monitor DSP 5.1.4</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFnB'>
+					<MenuStr>SF Monitor DSP 7.1.4</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFnF'>
+					<MenuStr>SF Monitor DSP AmbiX</MenuStr>
+				</PluginID>
+			</RTAS>
+			<TDM>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFt1'>
+					<MenuStr>SF Monitor DSP TI Mono</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFt2'>
+					<MenuStr>SF Monitor DSP TI Stereo</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFt5'>
+					<MenuStr>SF Monitor DSP TI 5.1</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFt7'>
+					<MenuStr>SF Monitor DSP TI 7.1</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFtA'>
+					<MenuStr>SF Monitor DSP TI 5.1.4</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFtB'>
+					<MenuStr>SF Monitor DSP TI 7.1.4</MenuStr>
+				</PluginID>
+				<PluginID manID='PrCA' prodID='SFdp' plugID='SFtF'>
+					<MenuStr>SF Monitor DSP TI AmbiX</MenuStr>
+				</PluginID>
+			</TDM>
+		</PluginList>
+		<DiscCtrls>
+			<CtrlID>MasterBypassID</CtrlID>
+			<CtrlID>Input</CtrlID>
+			<CtrlID>Order</CtrlID>
+			<CtrlID>Mount</CtrlID>
+		</DiscCtrls>
+	</Editor>
+
+</PageTables>

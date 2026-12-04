@@ -8,6 +8,7 @@
 //   --pattern <0..1>               (0 Kugel, 0.5 Niere, 1 Acht; Standard 0.5)
 //   --mount upright|inverted|endfire
 //   --yaw <deg> --pitch <deg> --roll <deg>
+//   --input afmt|fuma|ambix        (Standard afmt = NT-SF1 A-Format)
 //   --order FLU,FRD,BLD,BRU        (Kapsel je Eingang 1..4)
 //   --wshelf <Hz>:<dB>  --xyzshelf <Hz>:<dB>
 //   --gain <dB>  --lfe <dB>
@@ -319,6 +320,51 @@ static int selftest()
         check(maxd < 1e-7, msg);
     }
 
+    std::printf("9) B-Format-Eingang (FuMa, AmbiX) -> AmbiX-Ausgang\n");
+    {
+        const double az = -70, el = 25, r = kPi / 180.0;
+        const double ex = std::cos(el*r)*std::cos(az*r), ey = std::cos(el*r)*std::sin(az*r), ez = std::sin(el*r);
+        const int N = 2400;
+        std::vector<std::vector<float>> fuma(4, std::vector<float>(N)), ambix(4, std::vector<float>(N));
+        for (int i = 0; i < N; ++i) {
+            const float v = float(std::sin(2.0 * kPi * 1000.0 * i / 48000.0));
+            fuma[0][i] = float(v / std::sqrt(2.0)); fuma[1][i] = float(v * ex); fuma[2][i] = float(v * ey); fuma[3][i] = float(v * ez);
+            ambix[0][i] = v; ambix[1][i] = float(v * ey); ambix[2][i] = float(v * ez); ambix[3][i] = float(v * ex);
+        }
+        for (int k = 0; k < 2; ++k) {
+            Params q; q.layout = Layout::AmbiX_FOA;
+            q.input = k == 0 ? InputFormat::BFormat_FuMa : InputFormat::BFormat_AmbiX;
+            q.xyzShelfDb = 6; // darf bei B-Format nicht wirken
+            SFCoeffs c; computeCoeffs(q, &c);
+            std::vector<std::vector<float>> out; runBlocks(c, k == 0 ? fuma : ambix, out, 4);
+            double maxd = 0;
+            for (int i = 0; i < N; ++i) for (int o = 0; o < 4; ++o)
+                maxd = std::max(maxd, double(std::fabs(out[o][i] - ambix[o][i])));
+            char msg[96]; std::snprintf(msg, sizeof msg, "%s: Ausgang = AmbiX-Referenz (max. Abw. %.1e)", k == 0 ? "FuMa" : "AmbiX", maxd);
+            check(maxd < 1e-5, msg);
+        }
+    }
+
+    std::printf("10) Pattern-Trim und Kanalpegel wirken nur auf ihren Kanal\n");
+    {
+        Params q; q.layout = Layout::L7_1_4;
+        auto a = synthAFormat(20, 10, 4800, q.sampleRate);
+        SFCoeffs c; computeCoeffs(q, &c);
+        std::vector<std::vector<float>> ref; runBlocks(c, a, ref, 4);
+
+        Params t = q; t.patternTrim[0] = 0.4;  // nur L schaerfer
+        computeCoeffs(t, &c);
+        std::vector<std::vector<float>> o1; runBlocks(c, a, o1, 4);
+        bool othersSame = true;
+        for (int o = 1; o < 12; ++o) othersSame = othersSame && std::fabs(rms(o1[o], 480) - rms(ref[o], 480)) < 1e-6;
+        check(std::fabs(rms(o1[0], 480) - rms(ref[0], 480)) > 1e-3 && othersSame, "Trim auf L aendert nur L");
+
+        Params g = q; g.channelGainDb[3] = -6.0206;  // Lss halbe Amplitude
+        computeCoeffs(g, &c);
+        std::vector<std::vector<float>> o2; runBlocks(c, a, o2, 4);
+        check(std::fabs(rms(o2[3], 480) / rms(ref[3], 480) - 0.5) < 1e-4, "Lss -6 dB = halbe Amplitude");
+    }
+
     std::printf("\n%s (%d Fehler)\n", g_fail ? "FEHLGESCHLAGEN" : "ALLE TESTS OK", g_fail);
     return g_fail ? 1 : 0;
 }
@@ -351,6 +397,13 @@ static int render(int argc, char** argv)
             else if (v == "514") p.layout = Layout::L5_1_4; else if (v == "714") p.layout = Layout::L7_1_4;
             else if (v == "ambix") p.layout = Layout::AmbiX_FOA;
             else { std::fprintf(stderr, "Unbekanntes Layout\n"); return 2; }
+        }
+        else if (a == "--input") {
+            std::string v = next();
+            if (v == "afmt") p.input = InputFormat::NTSF1_AFormat;
+            else if (v == "fuma") p.input = InputFormat::BFormat_FuMa;
+            else if (v == "ambix") p.input = InputFormat::BFormat_AmbiX;
+            else { std::fprintf(stderr, "Unbekanntes Eingangsformat\n"); return 2; }
         }
         else if (a == "--pattern") p.pattern = std::atof(next().c_str());
         else if (a == "--yaw") p.yawDeg = std::atof(next().c_str());

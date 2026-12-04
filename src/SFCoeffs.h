@@ -9,6 +9,13 @@ namespace sf {
 // Kapselrichtungen des Tetraeders (SoundField-Konvention)
 enum class Capsule { FLU, FRD, BLD, BRU };
 
+// Eingangsformat
+enum class InputFormat {
+    NTSF1_AFormat,   // 4 Kapseln (Reihenfolge ueber inputCapsule), mit Kapselkorrektur
+    BFormat_FuMa,    // W X Y Z, W mit -3 dB (FuMa), keine Kapselkorrektur
+    BFormat_AmbiX    // W Y Z X (ACN/SN3D), keine Kapselkorrektur
+};
+
 // Montage des Mikrofons
 enum class Mount {
     Upright,    // stehend, Mikrofon zeigt nach oben
@@ -30,6 +37,8 @@ enum class Layout {
 struct Params {
     double sampleRate      = 48000.0;
 
+    InputFormat input      = InputFormat::NTSF1_AFormat;
+
     // Welche Kapsel liegt auf welchem Eingang (NT-SF1-Doku pruefen!)
     Capsule inputCapsule[SF_NUM_IN] = { Capsule::FLU, Capsule::FRD,
                                         Capsule::BLD, Capsule::BRU };
@@ -41,6 +50,10 @@ struct Params {
 
     // Virtuelle Mikrofone: 0 = Kugel, 0.5 = Niere, 1 = Acht
     double pattern         = 0.5;
+    // Pattern-Trim pro Ausgangskanal (Index = Kanal im Stem), wird auf pattern addiert
+    double patternTrim[SF_MAX_OUT] = {};
+    // Pegel pro Ausgangskanal in dB (LFE separat ueber lfeGainDb)
+    double channelGainDb[SF_MAX_OUT] = {};
     double stereoAngleDeg  = 45.0;  // halber Oeffnungswinkel der Stereo-Mikrofone
 
     Layout layout          = Layout::L7_1_4;
@@ -67,6 +80,10 @@ int trackChannels(Layout l);
 
 // Index des LFE-Kanals oder -1
 int lfeIndex(Layout l);
+
+// Name des Lautsprechers auf Kanal idx (z. B. "Lss"), "LFE" fuer den LFE-Kanal,
+// fuer AmbiX "W", "Y", "Z", "X"
+const char* channelName(Layout l, int idx);
 
 // Berechnet den kompletten Koeffizienten-Block
 void computeCoeffs(const Params& p, SFCoeffs* out);

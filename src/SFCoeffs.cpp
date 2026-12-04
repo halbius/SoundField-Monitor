@@ -127,37 +127,35 @@ SFBiquad lowPass(double fs, double f)
     return normalize((1 - cw) / 2, 1 - cw, (1 - cw) / 2, 1 + alpha, -2 * cw, 1 - alpha);
 }
 
-struct Speaker { double az, el; bool lfe; };
+struct Speaker { double az, el; bool lfe; const char* name; };
 
 int speakers(Layout l, double stereoAngle, Speaker* out)
 {
     if (l == Layout::Mono) {
-        out[0] = { 0, 0, false };
+        out[0] = { 0, 0, false, "C" };
         return 1;
     }
     if (l == Layout::Stereo) {
-        out[0] = { stereoAngle, 0, false };
-        out[1] = { -stereoAngle, 0, false };
+        out[0] = { stereoAngle, 0, false, "L" };
+        out[1] = { -stereoAngle, 0, false, "R" };
         return 2;
     }
     // Winkel nach Dolby/ITU, Reihenfolge wie Pro-Tools-Stem
-    static const Speaker k51[]  = {{30,0,false},{0,0,false},{-30,0,false},{110,0,false},{-110,0,false},{0,0,true}};
-    static const Speaker k71[]  = {{30,0,false},{0,0,false},{-30,0,false},{90,0,false},{-90,0,false},
-                                   {135,0,false},{-135,0,false},{0,0,true}};
-    static const Speaker k514[] = {{30,0,false},{0,0,false},{-30,0,false},{110,0,false},{-110,0,false},{0,0,true},
-                                   {45,45,false},{-45,45,false},{135,45,false},{-135,45,false}};
-    static const Speaker k714[] = {{30,0,false},{0,0,false},{-30,0,false},{90,0,false},{-90,0,false},
-                                   {135,0,false},{-135,0,false},{0,0,true},
-                                   {45,45,false},{-45,45,false},{135,45,false},{-135,45,false}};
+    static const Speaker k51[]  = {{30,0,false,"L"},{0,0,false,"C"},{-30,0,false,"R"},{110,0,false,"Ls"},{-110,0,false,"Rs"},{0,0,true,"LFE"}};
+    static const Speaker k71[]  = {{30,0,false,"L"},{0,0,false,"C"},{-30,0,false,"R"},{90,0,false,"Lss"},{-90,0,false,"Rss"},
+                                   {135,0,false,"Lsr"},{-135,0,false,"Rsr"},{0,0,true,"LFE"}};
+    static const Speaker k514[] = {{30,0,false,"L"},{0,0,false,"C"},{-30,0,false,"R"},{110,0,false,"Ls"},{-110,0,false,"Rs"},{0,0,true,"LFE"},
+                                   {45,45,false,"Ltf"},{-45,45,false,"Rtf"},{135,45,false,"Ltr"},{-135,45,false,"Rtr"}};
+    static const Speaker k714[] = {{30,0,false,"L"},{0,0,false,"C"},{-30,0,false,"R"},{90,0,false,"Lss"},{-90,0,false,"Rss"},
+                                   {135,0,false,"Lsr"},{-135,0,false,"Rsr"},{0,0,true,"LFE"},
+                                   {45,45,false,"Ltf"},{-45,45,false,"Rtf"},{135,45,false,"Ltr"},{-135,45,false,"Rtr"}};
     const Speaker* src = nullptr; int n = 0;
     switch (l) {
         case Layout::L5_1:   src = k51;  n = 6;  break;
         case Layout::L7_1:   src = k71;  n = 8;  break;
         case Layout::L5_1_4: src = k514; n = 10; break;
         case Layout::L7_1_4: src = k714; n = 12; break;
-        case Layout::AmbiX_FOA: return 0;
-        case Layout::Stereo:    return 0;
-        case Layout::Mono:      return 0;
+        default: return 0;
     }
     for (int i = 0; i < n; ++i) out[i] = src[i];
     return n;
@@ -184,6 +182,16 @@ int trackChannels(Layout l)
     return numOutputs(l);
 }
 
+const char* channelName(Layout l, int idx)
+{
+    static const char* kAmbiX[4] = { "W", "Y", "Z", "X" };
+    if (l == Layout::AmbiX_FOA)
+        return (idx >= 0 && idx < 4) ? kAmbiX[idx] : "";
+    Speaker spk[SF_MAX_OUT];
+    const int n = speakers(l, 45.0, spk);
+    return (idx >= 0 && idx < n) ? spk[idx].name : "";
+}
+
 int lfeIndex(Layout l)
 {
     switch (l) {
@@ -203,34 +211,48 @@ void computeCoeffs(const Params& p, SFCoeffs* c)
     std::memset(c, 0, sizeof(SFCoeffs));
     const double fs = p.sampleRate;
 
-    // --- A -> B ----------------------------------------------------------
-    // Ideale Nierenkapsel: a_i = 0.5*W + 0.5*(u_i . [X Y Z])
-    // => A = M * B, also B = M^-1 * A. Ergebnis: W = 1, |XYZ| = 1 fuer ebene Welle (SN3D).
-    double M[4][4], Minv[4][4];
-    for (int i = 0; i < SF_NUM_IN; ++i) {
-        const Vec3 u = capsuleDir(p.inputCapsule[i]);
-        M[i][0] = 0.5; M[i][1] = 0.5 * u.x; M[i][2] = 0.5 * u.y; M[i][3] = 0.5 * u.z;
+    // --- Eingang -> B (intern W X Y Z, SN3D: W = 1, |XYZ| = 1 fuer ebene Welle) ---
+    if (p.input == InputFormat::NTSF1_AFormat) {
+        // Ideale Nierenkapsel: a_i = 0.5*W + 0.5*(u_i . [X Y Z])  =>  B = M^-1 * A
+        double M[4][4], Minv[4][4];
+        for (int i = 0; i < SF_NUM_IN; ++i) {
+            const Vec3 u = capsuleDir(p.inputCapsule[i]);
+            M[i][0] = 0.5; M[i][1] = 0.5 * u.x; M[i][2] = 0.5 * u.y; M[i][3] = 0.5 * u.z;
+        }
+        if (!invert4(M, Minv)) {
+            // Ungueltige Kapselzuordnung (z. B. doppelt): stumm schalten
+            c->numOut = numOutputs(p.layout);
+            c->numCh = trackChannels(p.layout);
+            c->lfeIndex = -1;
+            c->smoothCoef = 1.0f;
+            for (int b = 0; b < SF_NUM_B; ++b)
+                for (int k = 0; k < SF_BIQ_PER_B; ++k) c->bq[b][k] = biquadIdentity();
+            c->lfeLP = biquadIdentity();
+            return;
+        }
+        for (int b = 0; b < 4; ++b)
+            for (int i = 0; i < 4; ++i) c->a2b[b][i] = float(Minv[b][i]);
+    } else if (p.input == InputFormat::BFormat_FuMa) {
+        // FuMa 1. Ordnung: W X Y Z, W um 1/sqrt(2) abgesenkt
+        c->a2b[0][0] = float(std::sqrt(2.0));
+        c->a2b[1][1] = 1.0f;
+        c->a2b[2][2] = 1.0f;
+        c->a2b[3][3] = 1.0f;
+    } else {
+        // AmbiX: W Y Z X (ACN/SN3D)
+        c->a2b[0][0] = 1.0f;   // W <- in 1
+        c->a2b[1][3] = 1.0f;   // X <- in 4
+        c->a2b[2][1] = 1.0f;   // Y <- in 2
+        c->a2b[3][2] = 1.0f;   // Z <- in 3
     }
-    if (!invert4(M, Minv)) {
-        // Ungueltige Kapselzuordnung (z. B. doppelt): stumm schalten
-        c->numOut = numOutputs(p.layout);
-        c->numCh = trackChannels(p.layout);
-        c->lfeIndex = -1;
-        c->smoothCoef = 1.0f;
-        for (int b = 0; b < SF_NUM_B; ++b)
-            for (int k = 0; k < SF_BIQ_PER_B; ++k) c->bq[b][k] = biquadIdentity();
-        c->lfeLP = biquadIdentity();
-        return;
-    }
-    for (int b = 0; b < 4; ++b)
-        for (int i = 0; i < 4; ++i) c->a2b[b][i] = float(Minv[b][i]);
 
-    // --- Kapselkorrektur -------------------------------------------------
+    // --- Kapselkorrektur (nur A-Format) ------------------------------------
     // Biquad 0: Shelf. Biquad 1: reserviert fuer NT-SF1-Kalibrierung.
-    c->bq[0][0] = highShelf(fs, p.wShelfHz, p.wShelfDb);
+    const bool aFormat = (p.input == InputFormat::NTSF1_AFormat);
+    c->bq[0][0] = aFormat ? highShelf(fs, p.wShelfHz, p.wShelfDb) : biquadIdentity();
     c->bq[0][1] = biquadIdentity();
     for (int b = 1; b < 4; ++b) {
-        c->bq[b][0] = highShelf(fs, p.xyzShelfHz, p.xyzShelfDb);
+        c->bq[b][0] = aFormat ? highShelf(fs, p.xyzShelfHz, p.xyzShelfDb) : biquadIdentity();
         c->bq[b][1] = biquadIdentity();
     }
 
@@ -255,19 +277,21 @@ void computeCoeffs(const Params& p, SFCoeffs* c)
         int numMain = 0;
         for (int s = 0; s < n; ++s) if (!spk[s].lfe) ++numMain;
 
-        const double pat = std::fmin(std::fmax(p.pattern, 0.0), 1.0);
-        double g = outGain;
-        if (p.normalizeDiffuse) {
-            // Mittlere Leistung eines Musters (1-p) + p*cos ueber die Kugel: (1-p)^2 + p^2/3
-            const double perSpk = (1.0 - pat) * (1.0 - pat) + pat * pat / 3.0;
-            g /= std::sqrt(numMain * perSpk);
-        }
         const double lfeGain = (p.lfeGainDb <= -120.0) ? 0.0 : std::pow(10.0, p.lfeGainDb / 20.0);
 
         for (int s = 0; s < n; ++s) {
             if (spk[s].lfe) {
                 c->dec[s][0] = float(lfeGain);
                 continue;
+            }
+            // Pattern pro Kanal: Hauptwert + Trim, begrenzt auf Kugel..Acht
+            const double pat = std::fmin(std::fmax(p.pattern + p.patternTrim[s], 0.0), 1.0);
+            double g = outGain * std::pow(10.0, p.channelGainDb[s] / 20.0);
+            if (p.normalizeDiffuse) {
+                // Mittlere Leistung eines Musters (1-p) + p*cos ueber die Kugel: (1-p)^2 + p^2/3.
+                // Pro Kanal normiert: Pattern-Aenderung aendert die Lautheit des Kanals nicht.
+                const double perSpk = (1.0 - pat) * (1.0 - pat) + pat * pat / 3.0;
+                g /= std::sqrt(numMain * perSpk);
             }
             const Vec3 d = dirFromAzEl(spk[s].az, spk[s].el);
             // Zeile = d^T * R  (Rotation in den Decoder eingerechnet)
