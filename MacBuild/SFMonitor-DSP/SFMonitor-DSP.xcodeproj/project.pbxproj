@@ -1,0 +1,323 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		42FEA8366D6C4C4FBFE7C7EE /* SFDSP_Describe.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 7BC282279AB1796B531466A9 /* SFDSP_Describe.cpp */; };
+		5B6E5FED79B8ABA3A442C8D7 /* AAX_Exports.cpp in Sources */ = {isa = PBXBuildFile; fileRef = C2FAA1C0CB7057C955DDE8D1 /* AAX_Exports.cpp */; };
+		69E4D6FADABD80E9D8565658 /* SFCore.c in Sources */ = {isa = PBXBuildFile; fileRef = 31F0BE5AE0121F2C80CC3A3D /* SFCore.c */; };
+		99C292BFE7E3D7259BFCCF07 /* SFDSP_AlgProc.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 75810BFE5EE013EFBDB1C328 /* SFDSP_AlgProc.cpp */; };
+		BA63226E6B3C2798752423CD /* SFDSP_MM_TI.dll in CopyFiles */ = {isa = PBXBuildFile; fileRef = 8A5187214670FF35CF00B07F /* SFDSP_MM_TI.dll */; };
+		DAD9FFFFC3FA442943100DBE /* SFCoeffs.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 5D255D2F44A7E7BA01F7C868 /* SFCoeffs.cpp */; };
+		E812DA277A3EC8DA404262A3 /* SFDSP_Parameters.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F22BECD097EDC40D5583ED67 /* SFDSP_Parameters.cpp */; };
+		FD107090C2F1152F3240D0F6 /* SFDSPPages.xml in Resources */ = {isa = PBXBuildFile; fileRef = 776E7881858C2DB702A66F01 /* SFDSPPages.xml */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		12CBA3EE81CF4A793796A51B /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 8;
+			dstPath = "";
+			dstSubfolderSpec = 7;
+			files = (
+				BA63226E6B3C2798752423CD /* SFDSP_MM_TI.dll in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		31F0BE5AE0121F2C80CC3A3D /* SFCore.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = SFCore.c; path = ../../src/SFCore.c; sourceTree = SOURCE_ROOT; };
+		4F089F8363E44BFF284FDC21 /* SFCoeffs.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SFCoeffs.h; path = ../../src/SFCoeffs.h; sourceTree = SOURCE_ROOT; };
+		57982B7A00B39CA0E0208C7B /* SFDSP_Describe.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SFDSP_Describe.h; path = ../../aax/SFDSP_Describe.h; sourceTree = SOURCE_ROOT; };
+		5BF9A8DA921958E06E5C4C5B /* SFCore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SFCore.h; path = ../../src/SFCore.h; sourceTree = SOURCE_ROOT; };
+		5D255D2F44A7E7BA01F7C868 /* SFCoeffs.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = SFCoeffs.cpp; path = ../../src/SFCoeffs.cpp; sourceTree = SOURCE_ROOT; };
+		75810BFE5EE013EFBDB1C328 /* SFDSP_AlgProc.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = SFDSP_AlgProc.cpp; path = ../../aax/SFDSP_AlgProc.cpp; sourceTree = SOURCE_ROOT; };
+		77697D96415A016752538350 /* SFDSP_Defs.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SFDSP_Defs.h; path = ../../aax/SFDSP_Defs.h; sourceTree = SOURCE_ROOT; };
+		776E7881858C2DB702A66F01 /* SFDSPPages.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = SFDSPPages.xml; path = ../../aax/SFDSPPages.xml; sourceTree = SOURCE_ROOT; };
+		7BC282279AB1796B531466A9 /* SFDSP_Describe.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = SFDSP_Describe.cpp; path = ../../aax/SFDSP_Describe.cpp; sourceTree = SOURCE_ROOT; };
+		8A5187214670FF35CF00B07F /* SFDSP_MM_TI.dll */ = {isa = PBXFileReference; lastKnownFileType = file; name = SFDSP_MM_TI.dll; path = ../../TI/SFDSP_MM_TI.dll; sourceTree = SOURCE_ROOT; };
+		BC28F0D2ED37E5587FB9A0CA /* SFDSP_Parameters.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SFDSP_Parameters.h; path = ../../aax/SFDSP_Parameters.h; sourceTree = SOURCE_ROOT; };
+		C2FAA1C0CB7057C955DDE8D1 /* AAX_Exports.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = AAX_Exports.cpp; path = "../../../avid/aax-sdk-2-9-0/Interfaces/AAX_Exports.cpp"; sourceTree = SOURCE_ROOT; };
+		F22BECD097EDC40D5583ED67 /* SFDSP_Parameters.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = SFDSP_Parameters.cpp; path = ../../aax/SFDSP_Parameters.cpp; sourceTree = SOURCE_ROOT; };
+		F36E2F4A6EC8B4BADD8EDB33 /* SFDSP_Alg.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SFDSP_Alg.h; path = ../../aax/SFDSP_Alg.h; sourceTree = SOURCE_ROOT; };
+		F5BF48AA40CAD7891EB709FC /* SFMonitor-DSP.aaxplugin */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "SFMonitor-DSP.aaxplugin"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1BADDC1D73C1A20F347483E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC /* SFMonitor-DSP.aaxplugin */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8D3FC6DB5D0827F168A73277 = {
+			isa = PBXGroup;
+			children = (
+				BB02FE6C4678B79B215868AF /* Source */,
+				8A5187214670FF35CF00B07F /* SFDSP_MM_TI.dll */,
+				1BADDC1D73C1A20F347483E1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BB02FE6C4678B79B215868AF /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				C2FAA1C0CB7057C955DDE8D1 /* AAX_Exports.cpp */,
+				75810BFE5EE013EFBDB1C328 /* SFDSP_AlgProc.cpp */,
+				7BC282279AB1796B531466A9 /* SFDSP_Describe.cpp */,
+				F22BECD097EDC40D5583ED67 /* SFDSP_Parameters.cpp */,
+				31F0BE5AE0121F2C80CC3A3D /* SFCore.c */,
+				5D255D2F44A7E7BA01F7C868 /* SFCoeffs.cpp */,
+				F36E2F4A6EC8B4BADD8EDB33 /* SFDSP_Alg.h */,
+				77697D96415A016752538350 /* SFDSP_Defs.h */,
+				57982B7A00B39CA0E0208C7B /* SFDSP_Describe.h */,
+				BC28F0D2ED37E5587FB9A0CA /* SFDSP_Parameters.h */,
+				5BF9A8DA921958E06E5C4C5B /* SFCore.h */,
+				4F089F8363E44BFF284FDC21 /* SFCoeffs.h */,
+				776E7881858C2DB702A66F01 /* SFDSPPages.xml */,
+			);
+			name = Source;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* SFMonitor-DSP */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD5B959833E219C36151D647 /* Build configuration list for PBXNativeTarget "SFMonitor-DSP" */;
+			buildPhases = (
+				F2AB5FB218DA8B84623F4557 /* Sources */,
+				4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */,
+				781C774F390DF12CD292A30B /* Resources */,
+				12CBA3EE81CF4A793796A51B /* CopyFiles */,
+				3205C0DED576131EA255AD2B /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SFMonitor-DSP";
+			productName = "SFMonitor-DSP";
+			productReference = F5BF48AA40CAD7891EB709FC /* SFMonitor-DSP.aaxplugin */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 2CA666E9AB7FD185F98B8152 /* Build configuration list for PBXProject "SFMonitor-DSP" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8D3FC6DB5D0827F168A73277;
+			productRefGroup = 1BADDC1D73C1A20F347483E1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* SFMonitor-DSP */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		781C774F390DF12CD292A30B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD107090C2F1152F3240D0F6 /* SFDSPPages.xml in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3205C0DED576131EA255AD2B /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/Applications/PACEAntiPiracy/Eden/Fusion/bin/wraptool \\\n    sign \\\n    --verbose \\\n    --account halfman \\\n    --wcguid CF675AD0-EFF1-11F1-A72F-00505692C25A \\\n    --signid QDL9Z59UMW \\\n    --in \"${BUILT_PRODUCTS_DIR}/${WRAPPER_NAME}\" \\\n    --out \"${SRCROOT}/../../fertig\" \\\n    --autoinstall on\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2AB5FB218DA8B84623F4557 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B6E5FED79B8ABA3A442C8D7 /* AAX_Exports.cpp in Sources */,
+				99C292BFE7E3D7259BFCCF07 /* SFDSP_AlgProc.cpp in Sources */,
+				42FEA8366D6C4C4FBFE7C7EE /* SFDSP_Describe.cpp in Sources */,
+				E812DA277A3EC8DA404262A3 /* SFDSP_Parameters.cpp in Sources */,
+				69E4D6FADABD80E9D8565658 /* SFCore.c in Sources */,
+				DAD9FFFFC3FA442943100DBE /* SFCoeffs.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2B645610CD3D8D67581A2E9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				AAX_SDK_ROOT = "$(HOME)/Documents/CA-dev/avid/aax-sdk-2-9-0";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = c11;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = "MAC=1";
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = macosx;
+				SYMROOT = "$(SRCROOT)/../xcode/Products";
+			};
+			name = Release;
+		};
+		638A1DC68E43C0A57EEF0228 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				AAX_SDK_ROOT = "$(HOME)/Documents/CA-dev/avid/aax-sdk-2-9-0";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = c11;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"MAC=1",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SYMROOT = "$(SRCROOT)/../xcode/Products";
+			};
+			name = Debug;
+		};
+		6791BF1F1E8A3A0981023556 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREPROCESSOR_DEFINITIONS = "MAC=1";
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(AAX_SDK_ROOT)/Interfaces",
+					"$(AAX_SDK_ROOT)/Interfaces/ACF",
+					"$(SRCROOT)/../../aax",
+					"$(SRCROOT)/../../src",
+				);
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				LIBRARY_SEARCH_PATHS = "$(AAX_SDK_ROOT)/Libs/Release";
+				MARKETING_VERSION = 1.0;
+				OBJROOT = "$(SRCROOT)/../xcode/Intermediates";
+				OTHER_LDFLAGS = "-lAAXLibrary_libcpp";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.alpen.aax.sfmonitor-dsp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				WRAPPER_EXTENSION = aaxplugin;
+			};
+			name = Release;
+		};
+		ADF8D10C1FBA999C12F23879 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"MAC=1",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(AAX_SDK_ROOT)/Interfaces",
+					"$(AAX_SDK_ROOT)/Interfaces/ACF",
+					"$(SRCROOT)/../../aax",
+					"$(SRCROOT)/../../src",
+				);
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Bundles";
+				LIBRARY_SEARCH_PATHS = "$(AAX_SDK_ROOT)/Libs/Release";
+				MARKETING_VERSION = 1.0;
+				OBJROOT = "$(SRCROOT)/../xcode/Intermediates";
+				OTHER_LDFLAGS = "-lAAXLibrary_libcpp";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.alpen.aax.sfmonitor-dsp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				WRAPPER_EXTENSION = aaxplugin;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2CA666E9AB7FD185F98B8152 /* Build configuration list for PBXProject "SFMonitor-DSP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				638A1DC68E43C0A57EEF0228 /* Debug */,
+				2B645610CD3D8D67581A2E9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DD5B959833E219C36151D647 /* Build configuration list for PBXNativeTarget "SFMonitor-DSP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADF8D10C1FBA999C12F23879 /* Debug */,
+				6791BF1F1E8A3A0981023556 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
